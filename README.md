@@ -1,153 +1,174 @@
-<!-- ============================================================
-  SETUP: Create a PUBLIC repo named exactly  SarubalaB6/SarubalaB6
-  Paste this file as README.md → it shows on your profile.
-  Search for "TODO" and replace with your real details.
-============================================================= -->
+
+<!-- ═══════════════ SARUBALA B • GITHUB PROFILE ═══════════════ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Sarubala%20B&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%C2%B7%20AI%20Enthusiast%20%C2%B7%20UI%2FUX%20Designer&descSize=18&descAlignY=60" width="100%" alt="banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:080C1D,50:142B55,100:513B8C&text=SARUBALA%20B.&fontSize=52&fontColor=FFFFFF&fontAlignY=42&desc=BUILDING%20%7C%20LEARNING%20%7C%20INNOVATING&descSize=15&descAlignY=68&animation=fadeIn" width="100%" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+AI-powered+web+apps;Turning+sketches+into+websites+(DrawToWeb+AI);Final-year+B.Tech+IT+%7C+Tamil+Nadu,+India;Always+learning.+Always+shipping." alt="Typing SVG" />
+<br/>
+
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=55D6FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Data+Analytics+Enthusiast;AI+Explorer+%7C+Creative+Thinker;Turning+Ideas+Into+Real+Projects" />
 </a>
 
 <br/>
 
-<a href="https://sarubala-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-sarubala--portfolio-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://linkedin.com/in/sarubalab"><img src="https://img.shields.io/badge/LinkedIn-sarubalab-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:TODO@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-
-<img src="https://komarev.com/ghpvc/?username=SarubalaB6&label=Profile%20Views&color=0e75b6&style=flat-square" alt="views"/>
+<a href="https://www.linkedin.com/in/sarubalab/">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://sarubala-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-Explore-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+<a href="https://github.com/SarubalaB6">
+<img src="https://img.shields.io/badge/GITHUB-Follow-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## ✦ ABOUT ME
 
 ```python
 class Sarubala:
-    name       = "Sarubala B"          # call me Saru
-    role       = "Full Stack Developer | AI Enthusiast"
-    education  = "B.Tech IT @ M.A.M. College of Engineering & Technology (Final Year)"
-    location   = "Mannargudi, Tamil Nadu, India 🇮🇳"
-    currently  = ["Building AI-powered products", "Sharpening Full Stack + ML skills"]
-    open_to    = ["Internships", "Full-time roles", "Collaborations"]
-    fun_fact   = "I can turn a hand-drawn sketch into a working website 😉"
+    role = "Full Stack Developer"
+    interests = ["Data Analytics", "Artificial Intelligence"]
+    languages = ["Python", "Java", "SQL", "JavaScript"]
+    technologies = ["Django", "HTML", "CSS", "React"]
+    tools = ["Git", "GitHub", "Power BI"]
+    currently_exploring = ["Generative AI", "Machine Learning"]
+
+    goal = "Build technology that makes a difference"
+
+    def mindset(self):
+        return "Learn. Build. Improve. Repeat."
 ```
 
+- 🎓 Information Technology Undergraduate
+- 💻 Interested in Full Stack Development and Data Analytics
+- 🤖 Exploring AI and Generative AI applications
+- 🎨 Passionate about creativity, design and technology
+- 🚀 Building practical projects and learning every day
+
 ---
 
-## 🛠️ Tech Stack
+## ✦ TECH STACK
 
 <div align="center">
 
-**Languages**
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=html,css,js,python,java,mysql&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" />
 
-**Tools & Design**
+### Frameworks & Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,figma,vscode,vercel&theme=dark" />
+<img src="https://skillicons.dev/icons?i=django,react,postgres,git,github,vscode&theme=dark" />
 
-<!-- TODO: add as you learn them: react, nodejs, express, mongodb, tailwind, tensorflow, flask -->
+<br/>
+
+<img src="https://img.shields.io/badge/SQL-Database-4479A1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power%20BI-Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/AI-Exploration-8B5CF6?style=flat-square"/>
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+## ✦ FEATURED PROJECTS
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🎨 DrawToWeb AI
-Converts hand-drawn sketches into working website code using AI.
-
-`HTML` `CSS` `JavaScript` `Python` `AI`
-
-[🔗 Repository](https://github.com/SarubalaB6/TODO-repo-name) · [🌐 Live Demo](https://TODO)
-
-</td>
-    <td width="50%" valign="top">
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
 ### 🎙️ VoicePrint
-Voice-based identification / analysis project. <!-- TODO: one line on what it does + result/accuracy -->
 
-`Python` `ML` `Audio Processing`
+**Voice-based Personal Vault**
 
-[🔗 Repository](https://github.com/SarubalaB6/TODO-repo-name) · [🌐 Live Demo](https://TODO)
+A voice-controlled project exploring speech recognition and secure access.
 
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### 🌐 Personal Portfolio
-Responsive personal portfolio, SEO-optimised and deployed on Vercel.
-
-`HTML` `CSS` `JavaScript` `Vercel`
-
-[🌐 Live Site](https://sarubala-portfolio.vercel.app)
+<a href="https://github.com/SarubalaB6/voiceprint">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-VoicePrint-8B5CF6?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
-    <td width="50%" valign="top">
+<td width="50%" valign="top">
 
-### ➕ Next Project
-<!-- TODO: add your best 4th project here -->
-Coming soon…
+### ✏️ DrawToWebsiteAI
+
+**Sketch to Website Generator**
+
+An AI-powered application that transforms hand-drawn website sketches into web interfaces.
+
+<a href="https://github.com/SarubalaB6/DrawToWebsiteAI">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-DrawToWebsiteAI-0EA5E9?style=for-the-badge&logo=github"/>
+</a>
 
 </td>
-  </tr>
+</tr>
 </table>
-
----
-
-## 💼 Experience
-
-| Role | Company | Focus |
-|------|---------|-------|
-| Full Stack Intern | **NoviTech** | Web application development |
-| UI/UX & ML Intern | **ARTIFAI TECH** | Interface design + machine learning |
-
----
-
-## 📊 GitHub Stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=SarubalaB6&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarubalaB6&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+### 🔬 CURRENTLY EXPLORING
 
-<img src="https://streak-stats.demolab.com?user=SarubalaB6&theme=tokyonight&hide_border=true" />
+**StudyBrief**
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=SarubalaB6&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+An AI-based student learning assistant focused on summarization, exam revision and learning productivity.
 
-<img src="https://github-profile-trophy.vercel.app/?username=SarubalaB6&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" />
+*Currently developing and exploring.*
 
 </div>
 
 ---
 
-## 🎯 Currently
-
-- 🔭 Building: **TODO – your current project**
-- 🌱 Learning: **React · Node.js · Machine Learning**
-- 🤝 Looking for: **internships / entry-level Full Stack & AI roles**
-- 💬 Ask me about: **web dev, UI design in Figma, turning ideas into products**
-
----
+## ✦ GITHUB ANALYTICS
 
 <div align="center">
 
-### 📬 Let's Connect
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SarubalaB6&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080C1D&title_color=55D6FF&icon_color=8B5CF6&text_color=E2E8F0" />
 
-<a href="https://linkedin.com/in/sarubalab"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" /></a>
-<a href="https://github.com/SarubalaB6"><img src="https://skillicons.dev/icons?i=github&theme=dark" /></a>
-<a href="https://sarubala-portfolio.vercel.app"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" /></a>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarubalaB6&layout=compact&theme=tokyonight&hide_border=true&bg_color=080C1D&title_color=55D6FF&text_color=E2E8F0" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" width="100%"/>
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=SarubalaB6&theme=tokyonight&hide_border=true&background=080C1D&ring=55D6FF&fire=8B5CF6&currStreakLabel=55D6FF" />
+
+</div>
+
+---
+
+## ✦ MY DEVELOPMENT JOURNEY
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SarubalaB6&bg_color=080C1D&color=55D6FF&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Contribution%20Journey" width="100%"/>
+
+</div>
+
+---
+
+## ✦ CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/sarubalab/">
+<img src="https://img.shields.io/badge/LinkedIn-Sarubala%20B.-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="https://sarubala-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8B5CF6?style=for-the-badge&logo=vercel"/>
+</a>
+
+<a href="https://github.com/SarubalaB6">
+<img src="https://img.shields.io/badge/GitHub-SarubalaB6-181717?style=for-the-badge&logo=github"/>
+</a>
+
+<br/><br/>
+
+### ✨ "Dream big. Learn continuously. Build fearlessly."
+
+<sub>Designed with curiosity and creativity by Sarubala B. © 2026</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:513B8C,50:142B55,100:080C1D&height=100&section=footer" width="100%"/>
 
 </div>
