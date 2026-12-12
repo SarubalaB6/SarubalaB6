@@ -1,5 +1,23 @@
 <p align="center">
   <img
+    src="https://sarubala-portfolio.vercel.app/images/sarubala-b.jpg"
+    alt="Sarubala B - Full Stack Developer and Data Analyst"
+    width="220"
+    height="220"
+  />
+</p>
+
+<h1 align="center">Hi 👋, I'm Sarubala B</h1>
+
+<p align="center">
+  <b>Full Stack Developer | Data Analyst | AI Explorer</b>
+</p>
+
+<p align="center">
+  Building real-world digital experiences with Web Development, Data, Python, SQL and AI.
+</p>
+<p align="center">
+  <img
     src="./sarubala-b.jpg"
     alt="Sarubala B - Full Stack Developer and Data Analyst"
     width="220"
