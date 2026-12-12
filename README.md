@@ -1,17 +1,15 @@
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/SarubalaB6/SarubalaB6/main/sarubala-b.jpg"
-    width="180"
-    height="180"
+    src="./sarubala-b.jpg"
     alt="Sarubala B - Full Stack Developer and Data Analyst"
-    style="border-radius: 50%;"
+    width="220"
   />
 </p>
 
 <h1 align="center">Hi 👋, I'm Sarubala B</h1>
 
 <p align="center">
-  <strong>Full Stack Developer | Data Analyst | AI Explorer</strong>
+  <b>Full Stack Developer | Data Analyst | AI Explorer</b>
 </p>
 
 <p align="center">
@@ -19,46 +17,40 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=800&color=00FFC6&center=true&vCenter=true&width=750&height=50&lines=Full+Stack+Web+Development;Turning+data+into+decisions;Building+real-world+projects;Exploring+GenAI+and+AI+Agents;Learning+Python+and+Django;Open+to+internships+and+entry-level+roles" alt="Typing animation" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=800&color=00FFC6&center=true&vCenter=true&width=750&height=50&lines=Turning+ideas+into+web+apps;Turning+data+into+decisions;Exploring+Python+and+Django;Experimenting+with+GenAI;Building+real-world+projects"
+    alt="Typing animation"
+  />
 </p>
 
 <p align="center">
   <a href="https://sarubala-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐%20PORTFOLIO-7B2FF7?style=for-the-badge" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/PORTFOLIO-7B2FF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
+
   <a href="https://www.linkedin.com/in/sarubalab">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
+
   <a href="mailto:sarubalab6@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-FF4D8D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+
   <a href="https://github.com/SarubalaB6">
     <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SarubalaB6&label=PROFILE%20VISITORS&color=00FFC6&style=for-the-badge&labelColor=0D1117" alt="Profile visitors" />
+  <img
+    src="https://komarev.com/ghpvc/?username=SarubalaB6&label=PROFILE%20VISITORS&color=00FFC6&style=for-the-badge&labelColor=0D1117"
+    alt="Profile visitors"
+  />
 </p>
 
 ---
 
-## 👩‍💻 About Me
-
-- 🎓 Final-year **B.Tech Information Technology** student
-- 💻 Focused on **Full Stack Web Development**
-- 📊 Building skills in **Data Analytics**
-- 🐍 Learning **Python and Django**
-- 🗄️ Working with **SQL, MySQL and databases**
-- 📈 Creating dashboards using **Power BI**
-- 🤖 Exploring **GenAI and AI Agents**
-- 🎨 Interested in **UI/UX and creative digital experiences**
-- 🚀 Building real-world projects and improving continuously
-- 💼 Open to **internships, entry-level opportunities and collaborations**
-
----
-
-## 🧬 My Developer Profile
+## 🧬 Boot Sequence
 
 ```python
 class Sarubala:
@@ -73,19 +65,14 @@ class Sarubala:
 
     education = "B.Tech Information Technology"
 
-    learning = [
-        "Python",
-        "Django",
-        "Data Analytics",
-        "GenAI",
-        "AI Agents"
-    ]
-
-    technologies = [
+    skills = [
         "HTML",
         "CSS",
         "JavaScript",
         "React",
+        "Python",
+        "Django",
+        "Java",
         "SQL",
         "Power BI",
         "Git",
@@ -95,122 +82,137 @@ class Sarubala:
     interests = [
         "Web Development",
         "Data Analytics",
-        "UI/UX",
-        "Artificial Intelligence"
+        "GenAI",
+        "AI Agents",
+        "UI/UX"
     ]
 
-    goal = "Build useful real-world technology"
+    currently_learning = [
+        "Python",
+        "Django",
+        "Data Analytics",
+        "GenAI"
+    ]
+
+    open_to = [
+        "Internships",
+        "Entry-level roles",
+        "Collaborations"
+    ]
 
     def motto(self):
-        return "Learn. Build. Improve. Repeat."
+        return "Learn. Build. Ship. Repeat."
 ```
 
 ---
 
-## 💻 Developer Mode
+## 👩‍💻 About Me
 
-<table>
+- 🎓 Final-year **B.Tech Information Technology** student
+- 💻 Interested in **Full Stack Web Development**
+- 📊 Building skills in **Data Analytics**
+- 🐍 Learning and improving **Python**
+- 🌐 Exploring **Django** for backend development
+- 🗄️ Working with **SQL and databases**
+- 📈 Creating dashboards using **Power BI**
+- 🤖 Exploring **Generative AI and AI Agents**
+- 🎨 Interested in **UI/UX and creative digital experiences**
+- 🚀 Building real-world projects and improving my portfolio
+- 💼 Open to **internships, entry-level opportunities and collaborations**
+
+---
+
+## 🎛️ Choose Your Mode
+
+<table align="center">
 <tr>
+
 <td width="50%" valign="top">
 
-### 🌐 Web Development
+### 💻 Developer Mode
 
-- HTML5
-- CSS3
+- Responsive web interfaces
+- HTML
+- CSS
 - JavaScript
 - React
-- Responsive Web Design
-- UI/UX Design
-- Git & GitHub
-
-</td>
-
-<td width="50%" valign="top">
-
-### 🐍 Backend & Programming
-
-- Python — learning
-- Django — learning
+- Python
+- Django
 - Java
-- SQL
-- MySQL
-- REST API concepts
+- Git & GitHub
+- UI / UX thinking
 
 </td>
-</tr>
-</table>
 
----
-
-## 📊 Data Analyst Mode
-
-<table>
-<tr>
 <td width="50%" valign="top">
 
-### 📈 Data Skills
+### 📊 Analyst Mode
 
-- Data Cleaning
-- Data Exploration
-- SQL Queries
+- Data cleaning
+- Data exploration
+- SQL
 - Excel
 - Power BI
-- Dashboard Creation
+- Dashboard creation
+- Data visualization
+- Data storytelling
+- Business insights
 
 </td>
 
-<td width="50%" valign="top">
-
-### 💡 Analytics
-
-- Data Visualization
-- Business Insights
-- Data Storytelling
-- KPI Analysis
-- Exploratory Data Analysis
-- Decision-oriented dashboards
-
-</td>
 </tr>
 </table>
-
----
-
-## 🤖 AI & GenAI
-
-I'm currently exploring the rapidly growing world of AI.
-
-- 🤖 Generative AI
-- 🧠 AI Agents
-- ✨ Prompt Engineering
-- 🔎 AI-powered applications
-- 🖼️ AI-assisted development
-- 🚀 AI + Web Development
 
 ---
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,py,django,java,mysql,git,github,figma,vscode&theme=dark" alt="Tech stack" />
+### 🌐 Web Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" alt="Web development skills" />
 </p>
 
-<p align="center">
+### 🐍 Programming & Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,django,java" alt="Programming skills" />
+</p>
+
+### 📊 Data & Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" alt="Database skills" />
+  <br><br>
+
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+
   <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/GenAI-7B2FF7?style=for-the-badge" alt="GenAI" />
-  <img src="https://img.shields.io/badge/AI%20Agents-FF4D8D?style=for-the-badge" alt="AI Agents" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-00FFC6?style=for-the-badge&logoColor=black" alt="Prompt Engineering" />
+</p>
+
+### 🤖 AI & GenAI
+
+<p>
+  <img src="https://img.shields.io/badge/GenAI-7B2FF7?style=for-the-badge" alt="Generative AI" />
+
+  <img src="https://img.shields.io/badge/AI%20Agents-00FFC6?style=for-the-badge&logoColor=black" alt="AI Agents" />
+
+  <img src="https://img.shields.io/badge/Prompt%20Engineering-FF4D8D?style=for-the-badge" alt="Prompt Engineering" />
+</p>
+
+### 🧰 Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode" alt="Tools" />
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Things I've Built
 
 ### 🧩 Draw2Web AI
 
-**Sketch → Website using AI**
+**Sketch → Website**
 
 An AI-powered project that explores converting hand-drawn website sketches into working web interfaces.
 
@@ -221,9 +223,9 @@ https://github.com/SarubalaB6/DrawToWebsiteAI
 
 ### 🔐 VoicePrint
 
-**Face + Voice Authentication Concept**
+**Face + Voice Authentication**
 
-A browser-based authentication project combining face recognition and voice verification concepts.
+A browser-based authentication concept combining face recognition and voice verification.
 
 🔗 **Repository:**  
 https://github.com/SarubalaB6/voiceprint
@@ -232,9 +234,9 @@ https://github.com/SarubalaB6/voiceprint
 
 ### 🍲 Homie Recipes
 
-**Creative Food Discovery Platform**
+**Food Discovery Platform**
 
-A simple recipe platform designed to explore food ideas through a clean and creative interface.
+A creative recipe platform designed for exploring food ideas and recipe content.
 
 🔗 **Repository:**  
 https://github.com/SarubalaB6/homie-recipes
@@ -245,20 +247,10 @@ https://github.com/SarubalaB6/homie-recipes
 
 **Full Stack Developer & Data Analyst Portfolio**
 
-A futuristic personal portfolio showcasing my projects, skills, certificates, analytics and professional profile.
+A futuristic personal portfolio showcasing projects, skills, certificates, analytics and professional information.
 
-🔗 **Live Website:**  
+🔗 **Live Portfolio:**  
 https://sarubala-portfolio.vercel.app/
-
----
-
-### 🎯 CAREERIQ
-
-**AI Career & Skill-Gap Copilot**
-
-An AI-focused career platform concept designed to help students understand their skills, discover suitable jobs and build career roadmaps.
-
-🚧 **Currently Building**
 
 ---
 
@@ -277,12 +269,25 @@ GenAI
    ↓
 AI Agents
    ↓
-Real-world AI Applications
+Real-World Projects
 ```
 
 ---
 
-## 📊 GitHub Activity
+## 🎯 2026 Goals
+
+- 🚀 Build more full-stack projects
+- 📊 Strengthen Data Analytics skills
+- 🐍 Improve Python development
+- 🌐 Build Django applications
+- 🤖 Explore GenAI and AI Agents
+- 📈 Create meaningful Power BI dashboards
+- 💼 Secure an internship / entry-level opportunity
+- 🌟 Build a strong GitHub and portfolio presence
+
+---
+
+## 📈 GitHub Activity
 
 <p align="center">
   <img
@@ -294,61 +299,26 @@ Real-world AI Applications
 <p align="center">
   <img
     src="https://streak-stats.demolab.com?user=SarubalaB6&theme=radical&hide_border=true&background=0D1117"
-    alt="Sarubala B GitHub streak"
+    alt="GitHub streak"
   />
 </p>
 
 ---
 
-## 🎯 2026 Goals
+## 📊 Most Used Languages
 
-- 🚀 Build more real-world full-stack applications
-- 📊 Strengthen Data Analytics skills
-- 🐍 Improve Python and Django
-- 🤖 Build practical GenAI applications
-- 🧠 Explore AI Agents
-- 💼 Prepare for internships and entry-level opportunities
-- 🌐 Improve my developer portfolio
-- 📚 Continue learning and building consistently
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarubalaB6&layout=compact&theme=radical&hide_border=true"
+    alt="Most used programming languages"
+  />
+</p>
 
 ---
 
-## 🤝 Let's Connect
+## 🔗 Connect With Me
 
 <p align="center">
 
 <a href="https://sarubala-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-7B2FF7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-</a>
-
-<a href="https://www.linkedin.com/in/sarubalab">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<a href="https://github.com/SarubalaB6">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-
-<a href="mailto:sarubalab6@gmail.com">
-  <img src="https://img.shields.io/badge/Email-FF4D8D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-</p>
-
----
-
-<p align="center">
-  <strong>✨ Learn. Build. Improve. Repeat. ✨</strong>
-</p>
-
-<p align="center">
-  <i>Building my journey from code → data → AI 🚀</i>
-</p>
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:FF4D8D,50:7B2FF7,100:00FFC6&section=footer&animation=twinkling"
-    width="100%"
-    alt="Footer"
-  />
-</p>
+  <img src="https://img.shields.io/badge/Portfolio-7B2FF7?style=for-the-badge&logo=
