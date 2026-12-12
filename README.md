@@ -1,97 +1,91 @@
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:00FFC6,50:7B2FF7,100:FF4D8D&text=Sarubala%20B&fontSize=70&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%2B%20Data%20Analyst&descAlignY=60&descSize=22"
-    width="100%"
-  />
-</p>
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://capsule-render.vercel.app/api?type=waving&height=280&color=0:00FFC6,50:7B2FF7,100\:FF4D8D&text=Sarubala%20B&fontSize=70&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20Data%20Analyst%20%7C%20AI%20Explorer&descAlignY=60&descSize=21](https://capsule-render.vercel.app/api?type=waving\&height=280\&color=0:00FFC6,50:7B2FF7,100\:FF4D8D\&text=Sarubala%20B\&fontSize=70\&fontColor=ffffff\&fontAlignY=38\&animation=fadeIn\&desc=Full%20Stack%20Developer%20%7C%20Data%20Analyst%20%7C%20AI%20Explorer\&descAlignY=60\&descSize=21)"
+&#x20;   width="100%"
+&#x20; />
+\</p>
 
-<p align="center">
-  <img
-    src="https://sarubala-portfolio.vercel.app/images/sarubala-b.jpg"
-    width="180"
-    height="180"
-    style="border-radius: 50%;"
-    alt="Sarubala B - Full Stack Developer and Data Analyst"
-  />
-</p>
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://sarubala-portfolio.vercel.app/images/sarubala-b.jpg](https://sarubala-portfolio.vercel.app/images/sarubala-b.jpg)"
+&#x20;   width="280"
+&#x20;   height="280"
+&#x20;   style="border-radius: 50%; object-fit: cover;"
+&#x20;   alt="Sarubala B - Full Stack Developer and Data Analyst"
+&#x20; />
+\</p>
 
-<h1 align="center">Hi 👋, I'm Sarubala B</h1>
+\<h2 align="center">Hi 👋, I'm Sarubala B\</h2>
 
-<p align="center">
-  <strong>Full Stack Developer | Data Analyst | AI Explorer</strong>
-</p>
+\<p align="center">
+&#x20; \<strong>Full Stack Developer • Data Analyst • AI Explorer\</strong>
+\</p>
 
-<p align="center">
-  Building real-world digital experiences with Web Development, Data, Python, SQL and AI.
-</p>
+\<p align="center">
+&#x20; Turning ideas into real-world digital experiences with
+&#x20; \<b>Web Development, Data, Python, SQL and AI.\</b>
+\</p>
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=800&color=00FFC6&center=true&vCenter=true&width=800&height=50&lines=Turning+ideas+into+web+apps;Turning+data+into+decisions;Exploring+Python+and+Django;Experimenting+with+GenAI;Building+real-world+projects;Open+to+internships+and+entry-level+roles"
-    alt="Typing animation"
-  />
-</p>
+\<p align="center">
+&#x20; \<a href="[https://sarubala-portfolio.vercel.app/](https://sarubala-portfolio.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-00FFC6?style=for-the-badge&logo=vercel&logoColor=0D1117](https://img.shields.io/badge/Portfolio-00FFC6?style=for-the-badge\&logo=vercel\&logoColor=0D1117)">
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/sarubalab](https://www.linkedin.com/in/sarubalab)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-7B2FF7?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-7B2FF7?style=for-the-badge\&logo=linkedin\&logoColor=white)">
+&#x20; \</a>
+&#x20; \<a href="mailto\:sarubalab6\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-FF4D8D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-FF4D8D?style=for-the-badge\&logo=gmail\&logoColor=white)">
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/SarubalaB6](https://github.com/SarubalaB6)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-00FFC6?style=for-the-badge&logo=github&logoColor=0D1117](https://img.shields.io/badge/GitHub-00FFC6?style=for-the-badge\&logo=github\&logoColor=0D1117)">
+&#x20; \</a>
+\</p>
 
-<p align="center">
-  <a href="https://sarubala-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_PORTFOLIO-7B2FF7?style=for-the-badge&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/sarubalab">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:sarubalab6@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-FF4D8D?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://github.com/SarubalaB6">
-    <img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=SarubalaB6&label=PROFILE%20VISITORS&color=00FFC6&style=for-the-badge&labelColor=0D1117"
-    alt="Profile visitors"
-  />
-</p>
-
-<br/>
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://komarev.com/ghpvc/?username=SarubalaB6&label=PROFILE%20VIEWS&color=7B2FF7&style=for-the-badge](https://komarev.com/ghpvc/?username=SarubalaB6\&label=PROFILE%20VIEWS\&color=7B2FF7\&style=for-the-badge)"
+&#x20;   alt="Profile Views"
+&#x20; />
+\</p>
 
 ---
 
-## 🧬 About Me
+## 🚀 What I'm Building
 
-- 🎓 Final-year **B.Tech Information Technology** student
-- 💻 Focused on **Full Stack Web Development**
-- 📊 Building skills in **Data Analytics**
-- 🐍 Learning and building with **Python**
-- 🌐 Exploring **Django** for backend development
-- 🗄️ Working with **SQL and databases**
-- 📈 Creating dashboards using **Power BI**
-- 🤖 Exploring **Generative AI and AI Agents**
-- 🎨 Interested in **UI/UX and creative digital experiences**
-- 🚀 Building real-world projects and continuously improving
-- 💼 Open to **internships, entry-level roles and collaborations**
+```text
+╔════════════════════════════════════════════════════════════╗
+║                                                            ║
+║   💻 Full Stack Development                               ║
+║   📊 Data Analytics                                       ║
+║   🐍 Learning Python & Django                             ║
+║   🤖 Exploring GenAI & AI Agents                          ║
+║   🗄️ SQL & Database Projects                              ║
+║   🎨 UI/UX & Interactive Web Experiences                  ║
+║                                                            ║
+╚════════════════════════════════════════════════════════════╝
+```
+
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://readme-typing-svg.demolab.com?font=Space+Mono&size=20&pause=1000&color=00FFC6&center=true&vCenter=true&width=800&lines=Turning+ideas+into+web+apps;Turning+data+into+decisions;Learning+Python+%26+Django;Exploring+GenAI+%26+AI+Agents;Building+real-world+projects;Always+learning.+Always+building](https://readme-typing-svg.demolab.com?font=Space+Mono\&size=20\&pause=1000\&color=00FFC6\&center=true\&vCenter=true\&width=800\&lines=Turning+ideas+into+web+apps;Turning+data+into+decisions;Learning+Python+%26+Django;Exploring+GenAI+%26+AI+Agents;Building+real-world+projects;Always+learning.+Always+building)."
+&#x20;   alt="Typing Animation"
+&#x20; />
+\</p>
 
 ---
 
-## 🧬 My Developer DNA
+## 🧬 Developer DNA
 
 ```python
-class Sarubala:
+class SarubalaB:
 
-    name = "Sarubala B"
-
-    roles = [
+    role = [
         "Full Stack Developer",
         "Data Analyst",
         "AI Explorer"
     ]
 
-    education = "B.Tech Information Technology"
-
-    location = "Tiruchirappalli, India"
-
-    currently_learning = [
+    learning = [
         "Python",
         "Django",
         "Data Analytics",
@@ -99,251 +93,237 @@ class Sarubala:
         "AI Agents"
     ]
 
-    building = [
-        "Web Applications",
-        "Data Dashboards",
-        "AI Experiments",
-        "Real-World Projects"
+    mindset = [
+        "Learn",
+        "Build",
+        "Improve",
+        "Repeat"
     ]
 
-    open_to = [
-        "Internships",
-        "Entry-Level Roles",
-        "Collaborations"
-    ]
-
-    def motto(self):
-        return "Learn. Build. Ship. Repeat."
+    goal = "Build technology that creates real-world impact"
 ```
 
 ---
 
 ## 🎛️ Choose Your Mode
 
-<table align="center">
-<tr>
+\<table>
+\<tr>
 
-<td width="50%" valign="top">
+\<td width="50%" align="center">
 
 ### 💻 Developer Mode
 
-- Responsive web interfaces
-- HTML
-- CSS
-- JavaScript
-- React
-- Python
-- Django
-- Java
-- UI / UX
-- Git & GitHub
+```text
+HTML
+CSS
+JavaScript
+React
+Python
+Django
+Java
+Git
+GitHub
+```
 
-</td>
+\</td>
 
-<td width="50%" valign="top">
+\<td width="50%" align="center">
 
 ### 📊 Analyst Mode
 
-- Data cleaning
-- Data exploration
-- SQL
-- Excel
-- Power BI
-- Dashboards
-- Data visualization
-- Data storytelling
-- Business insights
+```text
+SQL
+Excel
+Power BI
+Data Analysis
+Data Visualization
+Problem Solving
+AI
+GenAI
+```
 
-</td>
+\</td>
 
-</tr>
-</table>
+\</tr>
+\</table>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ My Toolbox
 
-### 💻 Development
+### 🌐 Web Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,py,django,java,mysql,git,github,vscode&theme=dark" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,react](https://skillicons.dev/icons?i=html,css,js,react)" />
+\</p>
+
+### 🐍 Programming
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java](https://skillicons.dev/icons?i=python,java)" />
+\</p>
 
 ### 📊 Data & Analytics
 
-<p align="center">
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" />
+\</p>
 
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+\<p align="center">
 
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+`SQL` • `Power BI` • `Excel` • `Data Analysis` • `Data Visualization`
 
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-
-  <img src="https://img.shields.io/badge/Data_Analytics-7B2FF7?style=for-the-badge" />
-
-</p>
+\</p>
 
 ### 🤖 AI & GenAI
 
-<p align="center">
+\<p align="center">
 
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+`GenAI` • `AI Agents` • `Prompt Engineering` • `AI-Powered Applications`
 
-  <img src="https://img.shields.io/badge/GenAI-FF4D8D?style=for-the-badge" />
+\</p>
 
-  <img src="https://img.shields.io/badge/AI_Agents-7B2FF7?style=for-the-badge" />
+### ⚙️ Tools
 
-  <img src="https://img.shields.io/badge/Prompt_Engineering-00FFC6?style=for-the-badge&logoColor=black" />
-
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🧩 Draw2Web AI
-
-**Sketch → Website using AI**
-
-An AI-powered project that explores converting hand-drawn website sketches into working web interfaces.
-
-🔗 **Repository:**  
-https://github.com/SarubalaB6/DrawToWebsiteAI
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+\</p>
 
 ---
 
-### 🔐 VoicePrint
+## 🌟 Featured Projects
 
-**Face + Voice Authentication Concept**
+### 🎨 Draw2Web AI
 
-A browser-based authentication project exploring face recognition and voice verification.
+**Draw → Website**
 
-🔗 **Repository:**  
-https://github.com/SarubalaB6/voiceprint
+An AI-powered concept focused on transforming hand-drawn website ideas into web experiences.
+
+🔗 [View Project](https://github.com/SarubalaB6/DrawToWebsiteAI)
 
 ---
 
-### 🍲 Homie Recipes
+### 🎙️ VoicePrint
 
-**Creative Recipe Discovery Platform**
+Exploring voice-based technology and AI-powered interactions.
 
-A simple and creative web platform designed for exploring food and recipe ideas.
+🔗 [View Project](https://github.com/SarubalaB6/voiceprint)
 
-🔗 **Repository:**  
-https://github.com/SarubalaB6/homie-recipes
+---
+
+### 🍳 Homie Recipes
+
+A web project focused on discovering and exploring recipes.
+
+🔗 [View Project](https://github.com/SarubalaB6/homie-recipes)
+
+---
+
+### 💼 CAREERIQ
+
+**AI Career & Skill-Gap Copilot**
+
+An AI-focused career platform concept designed around:
+
+```text
+Resume Analysis
+Job Matching
+Skill Gap Detection
+Career Roadmaps
+Project Ideas
+Mock Interviews
+Progress Analytics
+```
+
+🚧 **Currently Building**
 
 ---
 
 ### 🌐 Personal Portfolio
 
-**Full Stack Developer + Data Analyst Portfolio**
+My personal portfolio showcasing my journey as a Full Stack Developer and Data Analyst.
 
-A futuristic personal portfolio showcasing projects, skills, certificates and professional identity.
-
-🔗 **Live Portfolio:**  
-https://sarubala-portfolio.vercel.app/
+🔗 [Visit Portfolio](https://sarubala-portfolio.vercel.app/)
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Stats
 
-<p align="center">
+\<p align="center">   \<img     src="[https://github-readme-stats.vercel.app/api?username=SarubalaB6&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FFC6&icon_color=7B2FF7&text_color=ffffff](https://github-readme-stats.vercel.app/api?username=SarubalaB6\&show_icons=true\&hide_border=true\&bg_color=0D1117\&title_color=00FFC6\&icon_color=7B2FF7\&text_color=ffffff)"     height="180"   />
 
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=SarubalaB6&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FFC6&icon_color=7B2FF7&text_color=FFFFFF"
-    height="180"
-    alt="Sarubala B GitHub Stats"
-  />
+\<img  src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SarubalaB6&layout=compact&hide_border=true&bg_color=0D1117&title_color=FF4D8D&text_color=ffffff](https://github-readme-stats.vercel.app/api/top-langs/?username=SarubalaB6\&layout=compact\&hide_border=true\&bg_color=0D1117\&title_color=FF4D8D\&text_color=ffffff)"  height="180" />
 
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarubalaB6&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=00FFC6&text_color=FFFFFF"
-    height="180"
-    alt="Top Languages"
-  />
-
-</p>
+\</p>
 
 ---
 
-## 🔥 GitHub Streak
+## 🔥 Contribution Streak
 
-<p align="center">
-
-  <img
-    src="https://streak-stats.demolab.com?user=SarubalaB6&theme=radical&hide_border=true&background=0D1117&ring=7B2FF7&fire=FF4D8D&currStreakLabel=00FFC6"
-    alt="GitHub Streak"
-  />
-
-</p>
+\<p align="center">   \<img     src="[https://streak-stats.demolab.com?user=SarubalaB6&theme=dark&hide_border=true&background=0D1117&ring=00FFC6&fire=FF4D8D&currStreakLabel=7B2FF7](https://streak-stats.demolab.com?user=SarubalaB6\&theme=dark\&hide_border=true\&background=0D1117\&ring=00FFC6\&fire=FF4D8D\&currStreakLabel=7B2FF7)"     alt="GitHub Streak"   /> \</p>
 
 ---
 
-## 🏆 GitHub Achievements
+## 🐍 Contribution Graph
 
-<p align="center">
-
-  <img
-    src="https://github-profile-trophy.vercel.app/?username=SarubalaB6&theme=radical&no-frame=true&no-bg=true&margin-w=10&row=1"
-    alt="GitHub Trophies"
-  />
-
-</p>
+\<p align="center">   \<img     src="[https://github-readme-activity-graph.vercel.app/graph?username=SarubalaB6&bg_color=0D1117&color=00FFC6&line=7B2FF7&point=FF4D8D&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=SarubalaB6\&bg_color=0D1117\&color=00FFC6\&line=7B2FF7\&point=FF4D8D\&area=true\&hide_border=true)"     alt="Contribution Graph"   /> \</p>
 
 ---
 
-## 📈 Contribution Graph
+## 💡 My Current Focus
 
-<p align="center">
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=SarubalaB6&bg_color=0D1117&color=00FFC6&line=7B2FF7&point=FF4D8D&area=true&hide_border=true"
-    alt="GitHub Contribution Graph"
-  />
-
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-
-  <a href="https://sarubala-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-7B2FF7?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-
-  <a href="https://www.linkedin.com/in/sarubalab">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="https://github.com/SarubalaB6">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-
-  <a href="mailto:sarubalab6@gmail.com">
-    <img src="https://img.shields.io/badge/Email-FF4D8D?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-</p>
+```text
+┌─────────────────────────────────────────────┐
+│                                             │
+│  01  Full Stack Web Development             │
+│  02  Data Analytics                         │
+│  03  Python & Django                        │
+│  04  SQL & Power BI                         │
+│  05  GenAI & AI Agents                      │
+│  06  Building Real-World Projects           │
+│                                             │
+└─────────────────────────────────────────────┘
+```
 
 ---
 
-<p align="center">
+## 🌱 Learning Philosophy
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=1000&color=00FFC6&center=true&vCenter=true&width=700&height=45&lines=Learn.+Build.+Ship.+Repeat.;Turning+Ideas+Into+Impact;Building+Web+%7C+Data+%7C+AI"
-    alt="Closing typing animation"
-  />
+\<p align="center">
 
-</p>
+**Learn → Build → Break → Debug → Improve → Repeat**
 
-<p align="center">
-  <i>✨ Currently loading: more projects, more data, more AI ✨</i>
-</p>
+\</p>
 
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:FF4D8D,50:7B2FF7,100:00FFC6&section=footer&animation=twinkling"
-    width="100%"
-  />
-</p>
+\<p align="center">   I believe consistent learning and building real projects\<br>   is the best way to grow as a developer. \</p>
+
+---
+
+## 🤝 Let's Connect
+
+\<p align="center">
+
+\<a href="[https://sarubala-portfolio.vercel.app/](https://sarubala-portfolio.vercel.app/)"> \<img src="[https://img.shields.io/badge/🌐%20Portfolio-00FFC6?style=for-the-badge&logoColor=black](https://img.shields.io/badge/🌐%20Portfolio-00FFC6?style=for-the-badge\&logoColor=black)"> \</a>
+
+\<a href="[https://www.linkedin.com/in/sarubalab](https://www.linkedin.com/in/sarubalab)"> \<img src="[https://img.shields.io/badge/LinkedIn-7B2FF7?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-7B2FF7?style=for-the-badge\&logo=linkedin\&logoColor=white)"> \</a>
+
+\<a href="mailto\:sarubalab6\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-FF4D8D?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-FF4D8D?style=for-the-badge\&logo=gmail\&logoColor=white)">
+\</a>
+
+\</p>
+
+\<p align="center">
+&#x20; \<strong>💜 Thanks for visiting my profile!\</strong>
+\</p>
+
+\<p align="center">
+&#x20; \<i>Think • Code • Create • Grow\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img
+&#x20;   src="[https://capsule-render.vercel.app/api?type=waving&height=120&color=0:00FFC6,50:7B2FF7,100\:FF4D8D&section=footer](https://capsule-render.vercel.app/api?type=waving\&height=120\&color=0:00FFC6,50:7B2FF7,100\:FF4D8D\&section=footer)"
+&#x20;   width="100%"
+&#x20; />
+\</p>
