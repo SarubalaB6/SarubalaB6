@@ -1,42 +1,36 @@
 
-<!-- ======================================================
-     SARUBALA B. | PREMIUM GITHUB PROFILE
-     Theme: Midnight Navy + Electric Blue
-====================================================== -->
+<!-- ===================================================
+     SARUBALA B. | NEON AURORA PROFILE
+     Premium Animated GitHub README
+=================================================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050B1E,45:102B59,100:2563EB&height=230&section=header&text=SARUBALA%20B.&fontSize=58&fontColor=FFFFFF&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER%20%7C%20DATA%20ANALYST%20%7C%20AI%20EXPLORER&descSize=14&descAlignY=62&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:172554,70:075985,100:6D28D9&height=230&section=header&text=SARUBALA%20B.&fontSize=60&fontColor=FFFFFF&fontAlignY=40&desc=CREATING%20THE%20FUTURE%20THROUGH%20CODE&descSize=15&descAlignY=65&animation=twinkling" width="100%"/>
 
 <br/>
 
-<img src="https://github.com/SarubalaB6.png" width="155" height="155" alt="Sarubala B GitHub profile photo" />
+<img src="./sarubala-profile.png" width="175" alt="Sarubala B"/>
 
 <br/><br/>
 
-<h2>Hey there! I'm Sarubala 👋</h2>
-
-<h3>
-Building ideas into digital experiences.
-</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;Data+Analytics+Enthusiast;AI+Explorer+%26+Creative+Thinker;Learning+Today.+Building+Tomorrow." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2500&pause=800&color=38BDF8&center=true&vCenter=true&width=750&lines=Hello%2C+I'm+Sarubala+B.;Full+Stack+Developer;Data+Analytics+Enthusiast;AI+Explorer;Turning+Ideas+Into+Digital+Experiences" />
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/sarubalab/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://sarubala-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=vercel&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 <a href="https://github.com/SarubalaB6">
-<img src="https://img.shields.io/badge/GitHub-Follow-161B22?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GITHUB-111827?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=SarubalaB6&label=PROFILE%20VIEWS&color=2563EB&style=flat-square" />
+<img src="https://komarev.com/ghpvc/?username=SarubalaB6&label=PROFILE+VISITORS&color=0EA5E9&style=for-the-badge"/>
 
 </div>
 
@@ -44,64 +38,87 @@ Building ideas into digital experiences.
 
 <div align="center">
 
-## ◈ WHO AM I?
+# ✦ THE DEVELOPER BEHIND THE CODE ✦
 
-**A developer driven by curiosity, creativity and continuous learning.**
-
-</div>
-
-I'm an Information Technology undergraduate passionate about building useful applications, exploring intelligent technologies and turning ideas into practical solutions.
-
-- 🎓 B.Tech Information Technology
-- 💻 Interested in Full Stack Development
-- 📊 Exploring Data Analytics and visualization
-- 🤖 Learning Generative AI and Machine Learning
-- 🎨 Interested in creativity, design and technology
-- 🚀 Focused on building real-world projects
-
-<br/>
-
-<div align="center">
-
-### MY MINDSET
-
-**Think creatively. Code intelligently. Create impact.**
+### "Think beyond limits. Build beyond expectations."
 
 </div>
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+### 👋 About Me
+
+I'm **Sarubala B.**, an Information Technology undergraduate passionate about technology, creativity and innovation.
+
+I enjoy developing practical applications, exploring Artificial Intelligence and transforming ideas into meaningful digital solutions.
+
+- 🎓 B.Tech – Information Technology
+- 💻 Full Stack Development
+- 📊 Data Analytics
+- 🤖 Generative AI Exploration
+- 🎨 Creative technology and UI design
+- 🚀 Always learning something new
+
+</td>
+<td width="40%" valign="middle" align="center">
+
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding animation"/>
+
+**LEARN • CREATE • INNOVATE**
+
+</td>
+</tr>
+</table>
 
 ---
 
-## ◈ TECHNOLOGY UNIVERSE
-
 <div align="center">
+
+# ⚡ MY TECHNOLOGY WORLD
+
+*The tools I use and the technologies I explore.*
+
+</div>
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" />
+<div align="center">
 
-### Frameworks & Libraries
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark"/>
 
-<img src="https://skillicons.dev/icons?i=django,react&theme=dark" />
+</div>
 
-### Database & Development Tools
+### Frameworks & Development
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,git,github,vscode&theme=dark" />
+<div align="center">
 
-<br/>
+<img src="https://skillicons.dev/icons?i=django,react,nodejs,vscode,git,github&theme=dark"/>
 
-<img src="https://img.shields.io/badge/SQL-Database%20Management-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Power%20BI-Data%20Analytics-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/Generative%20AI-Exploring-8B5CF6?style=flat-square" />
+</div>
+
+### Database & Analytics
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb&theme=dark"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Generative%20AI-8B5CF6?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## ◈ SELECTED PROJECTS
-
 <div align="center">
 
-*Ideas transformed into working applications.*
+# 🚀 PROJECTS THAT DEFINE MY JOURNEY
+
+*Every project is another step forward.*
 
 </div>
 
@@ -109,55 +126,74 @@ I'm an Information Technology undergraduate passionate about building useful app
 <tr>
 <td width="50%" valign="top">
 
-<h3>🎨 DrawToWebsiteAI</h3>
+<div align="center">
 
-**AI-Powered Sketch to Website Generator**
+### 🎨 DrawToWebsiteAI
 
-Transforms hand-drawn website sketches into generated web interfaces using AI.
+<img src="https://img.shields.io/badge/AI-Powered-7C3AED?style=flat-square"/>
 
-**Core technologies**
+</div>
+
+An AI-powered application that transforms hand-drawn website sketches into generated web interfaces.
+
+**Technologies**
 - HTML, CSS, JavaScript
 - Node.js
 - Gemini API
 
+<div align="center">
+
 <a href="https://github.com/SarubalaB6/DrawToWebsiteAI">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE-2563EB?style=for-the-badge&logo=github"/>
 </a>
+
+</div>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🎙️ VoicePrint</h3>
+<div align="center">
 
-**Voice-Based Personal Vault**
+### 🎙️ VoicePrint
 
-A voice-controlled application exploring speech recognition and personalized access.
+<img src="https://img.shields.io/badge/Voice%20Technology-06B6D4?style=flat-square"/>
 
-**Core technologies**
+</div>
+
+A voice-controlled personal vault exploring speech recognition and personalized access.
+
+**Technologies**
 - JavaScript
 - Web Speech API
 - LocalStorage
-- Face recognition exploration
+- Face recognition
+
+<div align="center">
 
 <a href="https://github.com/SarubalaB6/voiceprint">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-8B5CF6?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE-7C3AED?style=for-the-badge&logo=github"/>
 </a>
+
+</div>
 
 </td>
 </tr>
-
 <tr>
 <td colspan="2" valign="top">
 
-<h3>📚 StudyBrief</h3>
+<div align="center">
 
-**AI-Based Student Learning Assistant**
+### 📚 StudyBrief
 
-An ongoing final-year project focused on text and document summarization, exam revision kits, flashcards and LinkedIn learning-post generation.
+<img src="https://img.shields.io/badge/IN%20DEVELOPMENT-F59E0B?style=flat-square"/>
 
-**Exploring:** Python · Django · NLP · Machine Learning · Analytics
+**AI-Based Summarization and Exam Revision Assistant**
 
-<sub>Currently in development</sub>
+An ongoing final-year project focused on summarization, exam questions, flashcards, revision materials and LinkedIn learning-post generation.
+
+**Exploring:** Python · Django · NLP · Machine Learning
+
+</div>
 
 </td>
 </tr>
@@ -166,84 +202,126 @@ An ongoing final-year project focused on text and document summarization, exam r
 <div align="center">
 
 <a href="https://github.com/SarubalaB6?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW%20ALL%20REPOSITORIES-EXPLORE%20MORE-0EA5E9?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/DISCOVER%20ALL%20PROJECTS-EXPLORE%20MY%20GITHUB-0EA5E9?style=for-the-badge&logo=github"/>
 </a>
 
 </div>
 
 ---
 
-## ◈ LEARNING & ACHIEVEMENTS
-
 <div align="center">
 
-| Area | Learning / Achievement |
-|:---|:---|
-| 🤖 Artificial Intelligence | IBM SkillsBuild – AI Fundamentals |
-| 🌱 Professional Development | IBM SkillsBuild – Lifelong Professional Skills |
-| 🍃 Database | MongoDB Basics for Students |
-| 💻 Development | Full Stack Development Internship – EK Academy |
+# 🏆 LEARNING & ACHIEVEMENTS
 
 </div>
 
----
+<table>
+<tr>
+<td align="center" width="25%">
 
-## ◈ GITHUB PERFORMANCE
+### 🤖
+
+**AI Fundamentals**
+
+IBM SkillsBuild
+
+</td>
+<td align="center" width="25%">
+
+### 🌱
+
+**Lifelong Professional Skills**
+
+IBM SkillsBuild
+
+</td>
+<td align="center" width="25%">
+
+### 🍃
+
+**MongoDB Basics**
+
+For Students
+
+</td>
+<td align="center" width="25%">
+
+### 💻
+
+**Full Stack Internship**
+
+EK Academy
+
+</td>
+</tr>
+</table>
+
+---
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=SarubalaB6&show_icons=true&hide_border=true&bg_color=071426&title_color=38BDF8&icon_color=60A5FA&text_color=E2E8F0&rank_icon=github" />
+# 📊 GITHUB ANALYTICS
+
+*Consistency is the key to growth.*
+
+<br/>
+
+<img width="90%" src="https://github-readme-stats.vercel.app/api?username=SarubalaB6&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080D20&title_color=38BDF8&icon_color=A78BFA&text_color=E2E8F0"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarubalaB6&layout=compact&hide_border=true&bg_color=071426&title_color=38BDF8&text_color=E2E8F0" />
+<img width="90%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SarubalaB6&layout=compact&theme=tokyonight&hide_border=true&bg_color=080D20&title_color=38BDF8&text_color=E2E8F0"/>
 
 <br/><br/>
 
-<img width="100%" src="https://streak-stats.demolab.com?user=SarubalaB6&theme=tokyonight&hide_border=true&background=071426&ring=38BDF8&fire=60A5FA&currStreakLabel=38BDF8" />
+<img width="90%" src="https://streak-stats.demolab.com?user=SarubalaB6&theme=tokyonight&hide_border=true&background=080D20&ring=38BDF8&fire=A78BFA&currStreakLabel=38BDF8"/>
 
 </div>
 
 ---
 
-## ◈ MY CONTRIBUTION JOURNEY
-
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SarubalaB6&bg_color=071426&color=38BDF8&line=3B82F6&point=FFFFFF&area=true&hide_border=true&custom_title=BUILDING%20MY%20DEVELOPER%20JOURNEY" />
+# 🌌 MY CONTRIBUTION JOURNEY
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SarubalaB6&bg_color=080D20&color=38BDF8&line=8B5CF6&point=FFFFFF&area=true&hide_border=true&custom_title=MY%20CODING%20JOURNEY"/>
 
 </div>
 
 ---
 
-## ◈ LET'S CONNECT
-
 <div align="center">
 
-**Have an idea, opportunity or interesting project? Let's connect!**
+# 💫 LET'S CONNECT
+
+### Great ideas begin with great conversations.
 
 <br/>
 
 <a href="https://www.linkedin.com/in/sarubalab/">
-<img src="https://img.shields.io/badge/LinkedIn-Sarubala%20B.-0A66C2?style=for-the-badge&logo=linkedin" />
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="https://sarubala-portfolio.vercel.app/">
-<img src="https://img.shields.io/badge/My%20Portfolio-Visit-2563EB?style=for-the-badge&logo=vercel" />
+<img src="https://img.shields.io/badge/Portfolio-Explore-7C3AED?style=for-the-badge&logo=vercel"/>
 </a>
 
 <a href="https://github.com/SarubalaB6">
-<img src="https://img.shields.io/badge/GitHub-SarubalaB6-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github"/>
 </a>
 
 <br/><br/>
 
-<h3>✨ Learn continuously. Build fearlessly. Make an impact.</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Dream+Big.;Keep+Learning.;Build+Something+Meaningful.;Your+Journey+Starts+Now." />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:102B59,100:050B1E&height=130&section=footer" width="100%" />
+<br/><br/>
 
-<sub>Crafted with curiosity and creativity by Sarubala B. © 2026</sub>
+### 💙 BUILT WITH PASSION. POWERED BY CURIOSITY.
+
+<sub>© 2026 Sarubala B. | Building • Learning • Innovating</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,45:075985,100:020617&height=130&section=footer&animation=twinkling" width="100%"/>
 
 </div>
 
-<!-- END OF SARUBALA B PROFILE README -->
+<!-- END OF PROFILE -->
