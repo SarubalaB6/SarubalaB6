@@ -1,6 +1,11 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=280&color=0:00FFC6,50:7B2FF7,100:FF4D8D&text=Sarubala%20B&fontSize=70&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%2B%20Data%20Analyst&descAlignY=60&descSize=22" width="100%" />
 </p>
+# Sarubala B
+
+Full Stack Developer | Data Analyst | AI Explorer
+
+Building real-world projects with Web Development, Data, Python, SQL and AI.
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2600&pause=800&color=00FFC6&center=true&vCenter=true&width=720&height=50&lines=Turning+ideas+into+web+apps;Turning+data+into+decisions;Experimenting+with+GenAI;Open+to+internships+and+entry-level+roles" />
